@@ -1,0 +1,367 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    display: flex;
+    gap: 900px;
+    background-color: white;
+    width: 1600px;
+    height: 90px;
+    box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.06);
+    position: fixed;
+}
+.header__box__wrapper{
+    display: flex;
+    gap: 40px;
+}
+.header__box__text{
+    font-size: 14px;
+    margin-top: 37px;
+    color: #000000;
+}
+.header__box__logo{
+    margin-left: 130px;
+    margin-top: 37px;
+}
+.section__wrapper__mountain{
+    margin-top: 77px;
+    margin-left: 128px;
+}
+.main__section__wrapper{
+    display: flex;
+    gap: 50px;
+}
+.wrapper__box__text{
+    margin-top: 80px;
+    font-size:10px ;
+    color: #999999;
+    font-family: 'Libre Franklin', sans-serif;
+}
+.wrapper__box__house{
+    font-size: 36px;
+    width: 450px;
+    color: #000000;
+    font-family: 'Tenor Sans', sans-serif;
+    margin-top: 18px;
+}
+.wrapper__box__id{
+    color: #666666;
+    width: 350px;
+    font-size: 16px;
+    margin-top: 30px;
+}
+.wrapper__box__by{
+    font-size: 10px;
+    font-weight: bold;
+    color: #000000;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 30px;
+}
+
+.section__box__img{
+    margin-top: 42px;
+    width: 387px;
+    height: 254px;
+}
+.box__wrapper__photograph{
+    color: #999999;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 24px;
+
+}
+.box__wrapper__helmut{
+    font-size: 20px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 330px;
+    margin-top: 18px;
+
+}
+.box__wrapper__launch{
+    font-size: 20px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 380px;
+    margin-top: 18px;
+}
+.box__wrapper__by{
+    font-weight: bold;
+    font-size: 10px;
+    color: #000000;
+    margin-top: 15px;
+
+}
+.display{
+    display: flex;
+    gap: 30px;
+    margin-left: 120px;
+}
+.main{
+    padding-top: 100px;
+}
+.box__wrapper__thousands{
+    font-size: 20px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 380px;
+    margin-top: 18px;
+}
+.box__wrapper__anonymous{
+    font-size: 20px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 360px;
+    margin-top: 18px;
+}
+.backgraund{
+    background-color: #E6E6E6;
+    width: 1230px;
+    height: 1px;
+    margin-left: 120px;
+    margin-top: 65px;
+}
+.content__wrapper__paragraph{
+    color: #999999;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 90px;
+    margin-left: 120px;
+}
+.wrapper__box__img{
+    margin-top: 30px;
+
+}
+.content__wrapper__text {
+    color: #999999;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 25px;
+
+}
+.content__wrapper__japan{
+    font-size: 19px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 270px;
+    margin-top: 18px;
+
+}
+.content__wrapper__reta{
+    font-weight: bold;
+    font-size: 10px;
+    color: #000000;
+    margin-top: 15px;
+
+}
+.flex{
+    display: flex;
+    gap: 30px;
+    margin-left: 120px;
+}
+.flex__colum{
+    display: flex;
+    gap: 30px;
+    margin-left: 120px;
+    margin-top: 50px;
+}
+.content__wrapper__helmut{
+    font-size: 19px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 260px;
+    margin-top: 18px;
+
+}
+.content__wrapper__suzanne{
+    font-size: 19px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 210px;
+    margin-top: 18px;
+
+}
+.content__wrapper__anu{
+    font-size: 19px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 260px;
+    margin-top: 18px;
+    text-align: start;
+
+}
+.content__box{
+    border:solid black 1px;
+    width: 205px;
+    height: 54px;
+    margin-top: 530px;
+    margin-left: -770px;
+}
+.content__box__text{
+    padding-top: 20px;
+    padding-left: 38px;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+}
+.content__box__bg{
+    background-color: #E6E6E6;
+    width: 1230px;
+    height: 1px;
+    margin-left: -490px;
+    margin-top: 120px;
+}
+.featured__box__text{
+    color: #999999;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 200px;
+}
+.featured__box__football{
+
+    margin-top: 30px;
+}
+.featured__box__graphic{
+    color: #999999;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: 25px;
+
+}
+.featured__box__fifa{
+    font-size: 19px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    margin-top: 18px;
+
+}
+.featured__box__by{
+    font-weight: bold;
+    font-size: 10px;
+    color: #000000;
+    margin-top: 15px;
+
+}
+.featured__box{
+    display: flex;
+    gap: 50px;
+    margin-left: 120px;
+
+}
+.featured__wrapper__box{
+    margin-top: 212px;
+}
+.featured__box__need{
+    font-size: 20px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000000;
+    width: 590px;
+    margin-top: 18px;
+}
+.featured__box__water{
+    margin-top: -132px;
+}
+.featured__box__content{
+    margin-top: 50px;
+}
+.footer__box{
+    background-color: black;
+    width: 1524px;
+    height: 617px;
+    margin-top: 100px;
+}
+.footer__box__logo {
+    display: flex;
+    gap: 15px;
+    padding-top: 93px;
+    margin-left: 120px;
+}
+.footer__box__logo img{
+    width: 135px;
+    height: 17px;
+}
+
+.footer__box__logo p {
+    color: #666666;
+    font-size: 10px;
+    padding-top: 8px ;
+}
+.footer__box__bg{
+    background-color: #E6E6E6;
+    width: 1250px;
+    height: 1px;
+   margin-left: 120px;
+    margin-top: 60px;
+    opacity: 30%;
+}
+.footer__box__text{
+    color: #FFFFFF;
+    font-size: 14px;
+    font-family: 'Libre Franklin', sans-serif;
+}
+
+.footer__box__categories{
+    color: #666666;
+    font-size: 10px;
+    margin-left: 120px;
+    margin-top: 60px;
+}
+.footer__box__control{
+    display: flex;
+    gap: 135px;
+    margin-top: 20px;
+    margin-left: 120px;
+}
+.box__control__wrapper{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+.email_box {
+    display: flex;
+    margin-top: 20px;
+}
+
+.email_box input {
+    width: 221px;
+    height: 48px;
+    padding-left: 15px;
+}
+
+.email_box button {
+    width: 79px;
+    height: 48px;
+    background-color: black;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+.footer__box__to{
+    color: #666666;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    margin-top: -40px;
+}
+.footer__links__text{
+    color: #FFFFFF;
+    font-size: 14px;
+    font-family: 'Libre Franklin', sans-serif;
+
+}
+.footer__links__title{
+    color: #666666;
+    font-size: 10px;
+    font-family: 'Libre Franklin', sans-serif;
+    padding-bottom: 20px;
+}
+.footer__links{
+    display: flex;
+    gap: 180px;
+    margin-top: 60px;
+    margin-left: 120px;
+}
+.footer__links__box{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}

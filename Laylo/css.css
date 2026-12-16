@@ -1,0 +1,875 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&display=swap');
+
+.wrapper {
+    position: relative;
+    border: whitesmoke solid 2px;
+    width: 1600px;
+    height: 90px;
+}
+
+.wrapper__logo {
+    position: relative;
+    top: 35px;
+    left: 120px;
+}
+
+.wrapper__nav {
+    display: flex;
+}
+
+.nav__home {
+    position: relative;
+    left: 1060px;
+    top: 8px;
+}
+
+.nav__link {
+    position: relative;
+    left: 1150px;
+    top: 8px;
+}
+
+.nav__title {
+    position: relative;
+    left: 1220px;
+    top: 8px;
+}
+
+.hero__image {
+    position: relative;
+    top: 100px;
+    left: 100px;
+    width: 700px;
+}
+
+.hero__category {
+    position: relative;
+    color: #999999;
+    left: 850px;
+    bottom: 370px;
+    font-size: 10px;
+}
+
+.hero__title {
+    position: relative;
+    width: 450px;
+    left: 850px;
+    bottom: 380px;
+    font-size: 36px;
+    color: #000000;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.hero__text {
+    position: relative;
+    width: 350px;
+    left: 850px;
+    bottom: 380px;
+    opacity: 50%;
+}
+
+.hero__link {
+    position: relative;
+    left: 855px;
+    bottom: 350px;
+    font-size: 5px;
+}
+
+.card__image {
+    position: relative;
+    left: 100px;
+    bottom: 228px;
+}
+
+.card__category {
+    position: relative;
+    right: 290px;
+    bottom: 205px;
+    color: #999999;
+}
+
+.card__title {
+    position: relative;
+    left: 100px;
+    width: 330px;
+    bottom: 210px;
+    font-size: 20px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.card__link {
+    position: relative;
+    left: 100px;
+    bottom: 210px;
+    font-size: 10px;
+}
+
+.collection__image {
+    position: relative;
+    left: 520px;
+    bottom: 615px;
+    width: 400px;
+    height: 252px;
+}
+
+.collection__category {
+    position: relative;
+    left: 120px;
+    bottom: 590px;
+}
+
+.collection__title {
+    position: relative;
+    left: 520px;
+    width: 383px;
+    bottom: 600px;
+    font-size: 20px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.collection__link {
+    position: relative;
+    left: 522px;
+    bottom: 600px;
+    font-size: 10px;
+}
+
+.gallery__image {
+    position: relative;
+    left: 955px;
+    bottom: 1000px;
+    width: 400px;
+    height: 252px;
+
+
+
+}
+
+.gallery__category {
+    position: relative;
+    left: 555px;
+    bottom: 975px;
+}
+
+.gallery__title {
+    position: relative;
+    left: 955px;
+    width: 380px;
+    bottom: 990px;
+    font-size: 20px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.gallery__link {
+    position: relative;
+    left: 957px;
+    bottom: 1000px;
+    font-size: 10px;
+}
+
+.feature__image {
+    position: relative;
+    left: 90px;
+    bottom: 990px;
+    width: 400px;
+    height: 260px;
+
+
+}
+
+.feature__category {
+    position: relative;
+    right: 304px;
+    bottom: 938px;
+}
+
+.feature__title {
+    position: relative;
+    color: #000000;
+    left: 88px;
+    width: 390px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 22px;
+    bottom: 965px;
+
+}
+
+.feature__link {
+    position: relative;
+    left: 90px;
+    bottom: 950px;
+}
+
+.design__image {
+    position: relative;
+    left: 520px;
+    bottom: 1365px;
+    width: 398px;
+    height: 250px;
+}
+
+.design__category {
+    position: relative;
+    left: 120px;
+    bottom: 1335px;
+}
+
+.design__title {
+    position: relative;
+    color: #000000;
+    left: 520px;
+    width: 364px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 22px;
+    bottom: 1350px;
+}
+
+.design__link {
+    position: relative;
+    left: 520px;
+    bottom: 1355px;
+}
+
+.work__image {
+    position: relative;
+    left: 955px;
+    bottom: 1795px;
+    width: 410px;
+    height: 255px;
+}
+
+.work__category {
+    position: relative;
+    left: 545px;
+    bottom: 1760px;
+}
+
+.work__title {
+    position: relative;
+    color: #000000;
+    left: 958px;
+    width: 410px;
+    font-family:"Tenor Sans", sans-serif;
+    font-size: 22px;
+    bottom: 1770px;
+}
+
+.work__link {
+    position: relative;
+    left: 960px;
+    bottom: 1770px;
+}
+
+.latest__image {
+    position: relative;
+    left: 130px;
+    bottom: 1600px;
+}
+
+.latest__title {
+    position: relative;
+    bottom: 1560px;
+    right: 1075px;
+}
+
+.post__image {
+    position: relative;
+    right: 310px;
+    bottom: 1660px;
+    width: 310px;
+    height: 210px;
+}
+
+.post__category {
+    position: relative;
+    left: 122px;
+    bottom: 1310px;
+    opacity: 50%;
+    font-size: 12px;
+}
+
+.post__title {
+    position: relative;
+    width: 290px;
+    height: 72px;
+    left: 120px;
+    bottom: 1320px;
+    font-size: 19px;
+    color: #000000;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.post__date {
+    position: relative;
+    left: 123px;
+    bottom: 1520px;
+}
+
+.story__image {
+    position: relative;
+    left: 452px;
+    bottom: 1875px;
+    width: 290px;
+    height: 210px;
+}
+
+.story__category {
+    position: relative;
+    left: 160px;
+    bottom: 1850px;
+}
+
+.story__title {
+    position: relative;
+    left: 450px;
+    width: 270px;
+    bottom: 1860px;
+    font-size: 20px;
+    font-family:"Tenor Sans", sans-serif;
+}
+
+.story__link {
+    position: relative;
+    left: 470px;
+    bottom: 1850px;
+}
+
+.article__image {
+    position: relative;
+    left: 760px;
+    bottom: 2242px;
+    width: 285px;
+    height: 210px;
+}
+
+.article__category {
+    position: relative;
+    left: 475px;
+    bottom: 2215px;
+}
+
+.article__title {
+    position: relative;
+    left: 760px;
+    width: 290px;
+    bottom: 2230px;
+    font-size: 20px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.article__link {
+    position: relative;
+    left: 780px;
+    bottom: 2240px;
+}
+
+.update__image {
+    position: relative;
+    left: 1063px;
+    bottom: 2635px;
+    width: 285px;
+    height: 210px;
+}
+
+.update__category {
+    position: relative;
+    left: 780px;
+    bottom: 2610px;
+}
+
+.update__title {
+    position: relative;
+    left: 1060px;
+    width: 270px;
+    bottom: 2620px;
+    font-size: 20px;
+    font-family: "Tenor Sans", sans-serif;
+}
+
+.update__link {
+    position: relative;
+    left: 1090px;
+    bottom: 2615px;
+}
+
+.box__image {
+    position: relative;
+    width: 285px;
+    height: 187px;
+    right:304px;
+    bottom:938px
+
+}
+
+.box__category {
+    position: relative;
+    right: 185px;
+    bottom:2540px;
+    width: 300px;
+    height: 240px;
+}
+
+.box__title {
+    position: relative;
+    left: 120px;
+    bottom: 2525px;
+    width: 300px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 20px;
+
+
+}
+
+.box__link {
+    position: relative;
+    left: 120px;
+    bottom: 2535px;
+}
+
+.item__image {
+    position: relative;
+    left: 440px;
+    bottom: 2920px;
+    width: 292px;
+    height: 215px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 20px;
+}
+
+.item__category {
+    position: relative;
+    left: 142px;
+    bottom: 2895px;
+}
+
+.item__title {
+    position: relative;
+    left: 435px;
+    bottom: 2900px;
+    width: 280px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 20px;
+}
+
+.item__link {
+    position: relative;
+    left: 450px;
+    bottom: 2910px;
+}
+
+.photo__image {
+    position: relative;
+    left: 752px;
+    bottom: 3302px;
+    width: 292px;
+    height: 215px;
+}
+
+.photo__category {
+    position: relative;
+    left: 460px;
+    bottom: 3278px;
+}
+
+.photo__title {
+    position: relative;
+    left: 758px;
+    bottom: 3290px;
+    width: 240px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 21px;
+}
+
+.photo__link {
+    position: relative;
+    left: 790px;
+    bottom: 3305px;
+}
+
+.photos__image {
+    position: relative;
+    left: 1065px;
+    bottom: 3710px;
+    width: 290px;
+    height: 215px;
+}
+
+.photos__category {
+    position: relative;
+    left: 775px;
+    bottom: 3685px;
+}
+
+.photos__title {
+    position: relative;
+    left: 1065px;
+    bottom: 3700px;
+    width: 340px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 20px;
+}
+
+.photos__link {
+    position: relative;
+    left: 1070px;
+    bottom: 3710px;
+}
+
+.latest__category {
+    position: relative;
+    left:130px;
+    bottom:3400px;
+    text-align: center;
+
+
+}
+
+.latest__info {
+    position: relative;
+    left: 130px;
+    bottom: 3400px;
+}
+
+.feature__thumbs {
+    position: relative;
+    right: 440px;
+    bottom: 3700px;
+}
+
+.story__cover {
+    position: relative;
+    left: 130px;
+    bottom: 3300px;
+    width: 570px;
+}
+
+.story__category {
+    position: relative;
+    right: 548px;
+    bottom: 3275px;
+}
+
+.story__heading {
+    position: relative;
+    left: 130px;
+    bottom: 3280px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 18px;
+
+}
+
+.story__arrow {
+    position: relative;
+    left: 130px;
+    bottom: 3275px;
+}
+
+.highlight__image {
+    position: relative;
+    left: 720px;
+    bottom: 3755px;
+    width: 570px;
+    height: 375px;
+}
+
+.highlight__category {
+    position: relative;
+    left: 150px;
+    bottom: 3725px;
+}
+
+.highlight__title {
+    position: relative;
+    left: 720px;
+    bottom: 3740px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 18px;
+    width: 470px;
+}
+
+.highlight__link {
+    position: relative;
+    left: 718px;
+    bottom: 3745px;
+}
+
+.guide__image {
+    position: relative;
+    left: 725px;
+    bottom: 3710px;
+    width: 570px;
+}
+
+.guide__category {
+    position: relative;
+    left: 152px;
+    bottom: 3680px;
+}
+
+.guide__title {
+    position: relative;
+    left: 70px;
+    bottom: 3580px;
+}
+
+.guide__link {
+    position: relative;
+    left: 725px;
+    bottom: 3680px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 18px;
+    width: 543px;
+}
+
+.about__image {
+
+    height: 375px;
+    position: relative;
+    left: 115px;
+    bottom: 4170px;
+    width: 590px;
+}
+
+.about__category {
+    position: relative;
+    right: 475px;
+    bottom: 4140px;
+}
+
+.about__title {
+    position: relative;
+    left: 115px;
+    bottom: 4145px;
+    font-family: "Tenor Sans", sans-serif;
+    font-size: 19px;
+}
+
+.about__link {
+    position: relative;
+    left: 116px;
+    bottom: 4147px;
+}
+
+.footer {
+    position: relative;
+    background-color: #141414;
+    width: 1900px;
+    height: 800px;
+    bottom: 4020px;
+    left: 50px;
+}
+
+.footer__logo {
+    position: relative;
+    left: 80px;
+    top: 120px;
+    color: white;
+}
+
+.footer__title {
+    position: relative;
+    left: 80px;
+    top: 30px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.footer__copyright {
+    position: relative;
+    color: #666666;
+    left: 250px;
+    bottom: 5px;
+}
+
+.footer__categories {
+    position: relative;
+    left: 85px;
+    top: 100px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.footer__animation {
+    position: relative;
+    left: 85px;
+    top: 110px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__interactive {
+    position: relative;
+    left: 85px;
+    top: 110px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__architecture {
+    position: relative;
+    left: 370px;
+    top: 40px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__miscellaneous {
+    position: relative;
+    left: 370px;
+    top: 38px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__design {
+    position: relative;
+    left: 620px;
+    bottom: 27px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__photography {
+    position: relative;
+    left: 620px;
+    bottom: 27px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__illustration {
+    position: relative;
+    left: 850px;
+    bottom: 90px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__product {
+    position: relative;
+    left: 850px;
+    bottom: 90px;
+    color: white;
+    font-size: 15px;
+}
+
+.footer__newsletter {
+    position: relative;
+    left: 1040px;
+    bottom: 200px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.footer__email-image {
+    position: relative;
+    left: 1040px;
+    bottom: 200px;
+    color: #999999;
+    font-size: 10px;
+}
+
+.footer__address {
+    position: relative;
+    left: 1060px;
+    bottom: 250px;
+    color: black;
+    font-size: 15px;
+}
+
+.footer__send {
+    position: relative;
+    left: 1262px;
+    bottom: 300px;
+    color: #000000;
+}
+
+.footer__send-text {
+    position: relative;
+    left: 1285px;
+    bottom: 348px;
+    color: white;
+    font-size: 13px;
+}
+
+.footer__information {
+    position: relative;
+    left: 85px;
+    bottom: 200px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.footer__about {
+    position: relative;
+    left: 85px;
+    bottom: 200px;
+    color: white;
+}
+
+.footer__contact {
+    position: relative;
+    left: 85px;
+    bottom: 200px;
+    color: white;
+}
+
+.footer__terms {
+    position: relative;
+    left: 85px;
+    bottom: 200px;
+    color: white;
+}
+
+.footer__follow {
+    position: relative;
+    left: 380px;
+    bottom: 340px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.footer__instagram {
+    position: relative;
+    left: 380px;
+    bottom: 340px;
+    color: white;
+}
+
+.footer__facebook {
+    position: relative;
+    left: 380px;
+    bottom: 340px;
+    color: white;
+}
+
+.footer__twitter {
+    position: relative;
+    left: 380px;
+    bottom: 340px;
+    color: white;
+}
+
+.footer__template {
+    position: relative;
+    left: 630px;
+    bottom: 480px;
+    color: #999999;
+    font-size: 16px;
+}
+
+.footer__image-license {
+    position: relative;
+    left: 630px;
+    bottom: 480px;
+    color: white;
+}
+
+.footer__powered {
+    position: relative;
+    left: 630px;
+    bottom: 480px;
+    color: white;
+}
